@@ -18,7 +18,6 @@ CloudOps Enterprise automates application build, testing, Docker image creation,
 | Containers | Docker, Docker Hub |
 | Orchestration | Kubernetes |
 | Configuration Management | Ansible |
-| Infrastructure | Terraform |
 | Monitoring | AWS CloudWatch |
 | Application | Node.js, Express |
 | Version Control | Git, GitHub |
