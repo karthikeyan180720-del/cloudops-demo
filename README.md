@@ -1,51 +1,86 @@
-\# CloudOps Enterprise Demo
 
+# CloudOps Enterprise
 
+### End-to-End AWS & DevOps Automation Project
 
-A complete AWS DevOps and Kubernetes training project.
+A hands-on DevOps project demonstrating CI/CD automation, containerization, Kubernetes deployment, and AWS cloud infrastructure integration.
 
+## Project Overview
 
+CloudOps Enterprise automates application build, testing, Docker image creation, and Kubernetes deployment using Jenkins and DevOps tools.
 
-\## Technologies
+## Technology Stack
 
+| Category | Technologies |
+|---|---|
+| Cloud | AWS EC2, IAM, VPC, ALB, S3 |
+| CI/CD | Jenkins, GitHub Actions |
+| Containers | Docker, Docker Hub |
+| Orchestration | Kubernetes |
+| Configuration Management | Ansible |
+| Infrastructure | Terraform |
+| Monitoring | AWS CloudWatch |
+| Application | Node.js, Express |
+| Version Control | Git, GitHub |
 
+## CI/CD Pipeline
 
-\- GitHub
+1. Developer pushes code to GitHub.
+2. Jenkins checks out the source code.
+3. Dependencies are installed.
+4. Application tests are executed.
+5. Docker image is built.
+6. Docker image is pushed to Docker Hub.
+7. Application is deployed to Kubernetes.
+8. Deployment and application health are verified.
 
-\- Docker
+## Project Structure
 
-\- Docker Hub
+```text
+cloudops-demo/
+├── .github/workflows/
+├── ansible/
+├── k8s/
+├── Dockerfile
+├── Jenkinsfile
+├── app.js
+├── package.json
+└── README.md
+```
 
-\- AWS IAM
+## Key Features
 
-\- AWS VPC
+- Automated Jenkins CI/CD pipeline
+- Docker image creation and publishing
+- Kubernetes application deployment
+- AWS cloud infrastructure integration
+- Application health endpoint
+- GitHub Actions OIDC testing
 
-\- EC2
+## Application Health Check
 
-\- ALB
+```text
+GET /health
+```
 
-\- Auto Scaling
+Expected response: Healthy application status.
 
-\- Route 53
+## Repository
 
-\- ACM
+https://github.com/karthikeyan180720-del/cloudops-demo
 
-\- Lambda
+## Developer
 
-\- CloudWatch
+**S. Karthikeyan**
 
-\- Elastic Beanstalk
+AWS & DevOps Engineer (Fresher)
 
-\- Jenkins
+BCA Graduate
 
-\- Ansible
+GitHub: https://github.com/karthikeyan180720-del
 
-\- Kubernetes
+Portfolio: https://karthikeyan180720-del.github.io/portfolio/
 
-\- Kubernetes Dashboard
+---
 
-\- AWS Client VPN
-\- Webhook test
-\- Testing Jenkins webhook
-Testing Jenkins webhook automation panita ah
-testing stage
+Learning | Building | Automating
