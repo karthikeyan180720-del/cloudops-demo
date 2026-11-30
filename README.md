@@ -32,6 +32,22 @@ CloudOps Enterprise automates application build, testing, Docker image creation,
 6. Docker image is pushed to Docker Hub.
 7. Application is deployed to Kubernetes.
 8. Deployment and application health are verified.
+9. 
+## Architecture Diagram
+
+```mermaid
+flowchart TD
+    A[Developer] --> B[GitHub Repository]
+    B --> C[Jenkins CI/CD]
+    C --> D[Install Dependencies]
+    D --> E[Application Testing]
+    E --> F[Docker Build]
+    F --> G[Docker Hub]
+    G --> H[Kubernetes Cluster]
+    H --> I[Application Deployment]
+    I --> J[Health Check]
+```
+
 
 ## Project Structure
 
